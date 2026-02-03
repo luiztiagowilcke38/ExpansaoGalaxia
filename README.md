@@ -1,7 +1,6 @@
 # Modelo Matemático de Crescimento de Galáxia
 
 **Autor:** Luiz Tiago Wilcke  
-*
 
  Uma simulação astrofísica para modelar o crescimento e a evolução de uma galáxia. Utilizando equações diferenciais e métodos de N-Corpos, o sistema simula a dinâmica gravitacional, a formação de estruturas e a expansão do disco galáctico.
 
